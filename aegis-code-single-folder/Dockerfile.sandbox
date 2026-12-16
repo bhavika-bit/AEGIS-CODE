@@ -1,7 +1,0 @@
-FROM python:3.11-slim
-WORKDIR /app
-COPY sandbox-requirements.txt ./requirements.txt
-RUN pip install --no-cache-dir -r requirements.txt
-COPY sandbox_manager.py ./sandbox_manager.py
-EXPOSE 8090
-CMD ["uvicorn","sandbox_manager:app","--host","0.0.0.0","--port","8090"]
